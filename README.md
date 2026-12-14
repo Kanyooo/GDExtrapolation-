@@ -1,6 +1,4 @@
-# How Much Is a Free Step Worth? Extrapolation in Gradient Descent
-
-Anonymous numerical supplement. Python 3.12, CPU only. No dataset downloads, credentials, network services or external project directories are needed after dependency installation. Extract the archive before running. Use a writable directory and leave Python assertions enabled.
+# Terminal and Periodic Extrapolation in Gradient Descent
 
 ## Getting started
 
