@@ -1,0 +1,62 @@
+{
+  "gamma": "11/10",
+  "coefficient": "alpha=N(c-1)",
+  "domain": "0 <= alpha <= upper: Huber; upper <= alpha <= 1: planar; alpha >= 1: quadratic",
+  "dimension": "all fixed d >= 2, and unrestricted dimension",
+  "rows": [
+    {
+      "N": 100,
+      "lower": "0.42029084",
+      "endpoint_upper": "0.42029085",
+      "upper": "0.449740",
+      "max_gap": "0.02944916",
+      "verified_cells": 548,
+      "max_dyadic_depth": 16
+    },
+    {
+      "N": 320,
+      "lower": "0.38695203",
+      "endpoint_upper": "0.38695204",
+      "upper": "0.396775",
+      "max_gap": "0.00982297",
+      "verified_cells": 268,
+      "max_dyadic_depth": 16
+    },
+    {
+      "N": 1000,
+      "lower": "0.35885206",
+      "endpoint_upper": "0.35885207",
+      "upper": "0.362215",
+      "max_gap": "0.00336294",
+      "verified_cells": 219,
+      "max_dyadic_depth": 17
+    },
+    {
+      "N": 10000,
+      "lower": "0.31544889",
+      "endpoint_upper": "0.31544890",
+      "upper": "0.315832",
+      "max_gap": "0.00038311",
+      "verified_cells": 109,
+      "max_dyadic_depth": 18
+    },
+    {
+      "N": 100000,
+      "lower": "0.28445547",
+      "endpoint_upper": "0.28445548",
+      "upper": "0.284500",
+      "max_gap": "0.00004453",
+      "verified_cells": 48,
+      "max_dyadic_depth": 19
+    },
+    {
+      "N": 1000000,
+      "lower": "0.26109217",
+      "endpoint_upper": "0.26109218",
+      "upper": "0.261098",
+      "max_gap": "0.00000583",
+      "verified_cells": 31,
+      "max_dyadic_depth": 20
+    }
+  ]
+}

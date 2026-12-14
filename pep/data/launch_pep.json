@@ -1,0 +1,2090 @@
+[
+  {
+    "h": "0.5",
+    "j": 1,
+    "N": 2,
+    "arms": {
+      "GD": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.4999999990595383,
+        "scaled_primal_objective": 1.000000003761847,
+        "scaled_dual_objective": 1.0000000037480674,
+        "absolute_primal_dual_gap": 1.3779644092437593e-11,
+        "min_interpolation_slack": -1.1935681332175818e-09,
+        "min_gram_eigenvalue": -7.947797572611863e-10,
+        "output_normalization_error": 1.0974854358636321e-10
+      },
+      "rule": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.4999999990595383,
+        "scaled_primal_objective": 1.000000003761847,
+        "scaled_dual_objective": 1.0000000037480674,
+        "absolute_primal_dual_gap": 1.3779644092437593e-11,
+        "min_interpolation_slack": -1.1935681332175818e-09,
+        "min_gram_eigenvalue": -7.947797572611863e-10,
+        "output_normalization_error": 1.0974854358636321e-10
+      },
+      "terminal_pair": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.4999999990595383,
+        "scaled_primal_objective": 1.000000003761847,
+        "scaled_dual_objective": 1.0000000037480674,
+        "absolute_primal_dual_gap": 1.3779644092437593e-11,
+        "min_interpolation_slack": -1.1935681332175818e-09,
+        "min_gram_eigenvalue": -7.947797572611863e-10,
+        "output_normalization_error": 1.0974854358636321e-10
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.36363636329000604,
+        "scaled_primal_objective": 1.8906250036015775,
+        "scaled_dual_objective": 1.890625004152629,
+        "absolute_primal_dual_gap": 5.510514267115241e-10,
+        "min_interpolation_slack": -6.140481456640146e-10,
+        "min_gram_eigenvalue": -8.946175482810673e-10,
+        "output_normalization_error": 0.0
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.36363636329000604,
+        "scaled_primal_objective": 1.8906250036015775,
+        "scaled_dual_objective": 1.890625004152629,
+        "absolute_primal_dual_gap": 5.510514267115241e-10,
+        "min_interpolation_slack": -6.140481456640146e-10,
+        "min_gram_eigenvalue": -8.946175482810673e-10,
+        "output_normalization_error": 0.0
+      },
+      "one_pair_later": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.4999999990595383,
+        "scaled_primal_objective": 1.000000003761847,
+        "scaled_dual_objective": 1.0000000037480674,
+        "absolute_primal_dual_gap": 1.3779644092437593e-11,
+        "min_interpolation_slack": -1.1935681332175818e-09,
+        "min_gram_eigenvalue": -7.947797572611863e-10,
+        "output_normalization_error": 1.0974854358636321e-10
+      },
+      "half_increment": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.4999999990595383,
+        "scaled_primal_objective": 1.000000003761847,
+        "scaled_dual_objective": 1.0000000037480674,
+        "absolute_primal_dual_gap": 1.3779644092437593e-11,
+        "min_interpolation_slack": -1.1935681332175818e-09,
+        "min_gram_eigenvalue": -7.947797572611863e-10,
+        "output_normalization_error": 1.0974854358636321e-10
+      },
+      "double_increment": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.4999999990595383,
+        "scaled_primal_objective": 1.000000003761847,
+        "scaled_dual_objective": 1.0000000037480674,
+        "absolute_primal_dual_gap": 1.3779644092437593e-11,
+        "min_interpolation_slack": -1.1935681332175818e-09,
+        "min_gram_eigenvalue": -7.947797572611863e-10,
+        "output_normalization_error": 1.0974854358636321e-10
+      }
+    }
+  },
+  {
+    "h": "0.5",
+    "j": 1,
+    "N": 4,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.3333333333202997,
+        "scaled_primal_objective": 1.0000000000782021,
+        "scaled_dual_objective": 1.0000000000441422,
+        "absolute_primal_dual_gap": 3.40598660386604e-11,
+        "min_interpolation_slack": -8.088757441626626e-11,
+        "min_gram_eigenvalue": -2.456391556172416e-10,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.2666666666530704,
+        "scaled_primal_objective": 1.5625000001593308,
+        "scaled_dual_objective": 1.5625000001310947,
+        "absolute_primal_dual_gap": 2.823608014068668e-11,
+        "min_interpolation_slack": -9.89087145519818e-11,
+        "min_gram_eigenvalue": -1.4832411678646441e-10,
+        "output_normalization_error": 0.0
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.2666666666530704,
+        "scaled_primal_objective": 1.5625000001593308,
+        "scaled_dual_objective": 1.5625000001310947,
+        "absolute_primal_dual_gap": 2.823608014068668e-11,
+        "min_interpolation_slack": -9.89087145519818e-11,
+        "min_gram_eigenvalue": -1.4832411678646441e-10,
+        "output_normalization_error": 0.0
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.222222222210347,
+        "scaled_primal_objective": 2.2500000002404734,
+        "scaled_dual_objective": 2.2500000002813625,
+        "absolute_primal_dual_gap": 4.0889069907734665e-11,
+        "min_interpolation_slack": -1.6222356791217862e-10,
+        "min_gram_eigenvalue": -1.9037316090399863e-10,
+        "output_normalization_error": 0.0
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.222222222210347,
+        "scaled_primal_objective": 2.2500000002404734,
+        "scaled_dual_objective": 2.2500000002813625,
+        "absolute_primal_dual_gap": 4.0889069907734665e-11,
+        "min_interpolation_slack": -1.6222356791217862e-10,
+        "min_gram_eigenvalue": -1.9037316090399863e-10,
+        "output_normalization_error": 0.0
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.3333333333202997,
+        "scaled_primal_objective": 1.0000000000782021,
+        "scaled_dual_objective": 1.0000000000441422,
+        "absolute_primal_dual_gap": 3.40598660386604e-11,
+        "min_interpolation_slack": -8.088757441626626e-11,
+        "min_gram_eigenvalue": -2.456391556172416e-10,
+        "output_normalization_error": 0.0
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.2962962961582049,
+        "scaled_primal_objective": 1.2656250011797106,
+        "scaled_dual_objective": 1.2656250010779329,
+        "absolute_primal_dual_gap": 1.017776973810669e-10,
+        "min_interpolation_slack": -5.666239144552776e-10,
+        "min_gram_eigenvalue": -6.217642324469875e-10,
+        "output_normalization_error": 0.0
+      },
+      "double_increment": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.4374999963694186,
+        "scaled_primal_objective": 0.5804988758476588,
+        "scaled_dual_objective": 0.5804988754079613,
+        "absolute_primal_dual_gap": 4.396975006315529e-10,
+        "min_interpolation_slack": -1.855563341868205e-09,
+        "min_gram_eigenvalue": -1.9390864320796456e-09,
+        "output_normalization_error": 0.0
+      }
+    }
+  },
+  {
+    "h": "0.5",
+    "j": 1,
+    "N": 8,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.19999999976862118,
+        "scaled_primal_objective": 1.0000000023137885,
+        "scaled_dual_objective": 1.000000002268479,
+        "absolute_primal_dual_gap": 4.530953390258219e-11,
+        "min_interpolation_slack": -8.947581564555662e-11,
+        "min_gram_eigenvalue": -1.8440876640866787e-10,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.13793103434051887,
+        "scaled_primal_objective": 2.1025000043363558,
+        "scaled_dual_objective": 2.102500004414644,
+        "absolute_primal_dual_gap": 7.828804271525769e-11,
+        "min_interpolation_slack": -1.936575344529956e-10,
+        "min_gram_eigenvalue": -2.3463756533342274e-10,
+        "output_normalization_error": 0.0
+      },
+      "terminal_pair": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.1739130419494841,
+        "scaled_primal_objective": 1.3225000232507838,
+        "scaled_dual_objective": 1.3225000230681287,
+        "absolute_primal_dual_gap": 1.8265500223435538e-10,
+        "min_interpolation_slack": -8.491449765557491e-10,
+        "min_gram_eigenvalue": -1.6990948560395435e-09,
+        "output_normalization_error": 0.0
+      },
+      "immediate": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.12499999920675939,
+        "scaled_primal_objective": 2.560000032491135,
+        "scaled_dual_objective": 2.5600000325557355,
+        "absolute_primal_dual_gap": 6.460032508925906e-11,
+        "min_interpolation_slack": -1.1884269124351476e-09,
+        "min_gram_eigenvalue": -1.303750523803528e-09,
+        "output_normalization_error": 0.0
+      },
+      "half_prefix": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.12499999920675939,
+        "scaled_primal_objective": 2.560000032491135,
+        "scaled_dual_objective": 2.5600000325557355,
+        "absolute_primal_dual_gap": 6.460032508925906e-11,
+        "min_interpolation_slack": -1.1884269124351476e-09,
+        "min_gram_eigenvalue": -1.303750523803528e-09,
+        "output_normalization_error": 0.0
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.15384615365427778,
+        "scaled_primal_objective": 1.690000004215517,
+        "scaled_dual_objective": 1.6900000043283234,
+        "absolute_primal_dual_gap": 1.1280643086308828e-10,
+        "min_interpolation_slack": -2.899893658536712e-10,
+        "min_gram_eigenvalue": -2.6360438090253906e-10,
+        "output_normalization_error": 2.6645352591003757e-15
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.16326530578398876,
+        "scaled_primal_objective": 1.5006250062217972,
+        "scaled_dual_objective": 1.500625006363868,
+        "absolute_primal_dual_gap": 1.4207079956918278e-10,
+        "min_interpolation_slack": -3.7305758482375495e-10,
+        "min_gram_eigenvalue": -4.300558648320741e-10,
+        "output_normalization_error": 1.1102230246251565e-16
+      },
+      "double_increment": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.3349609241320787,
+        "scaled_primal_objective": 0.35650998604153933,
+        "scaled_dual_objective": 0.35650998553952845,
+        "absolute_primal_dual_gap": 5.020108773123866e-10,
+        "min_interpolation_slack": -4.911914763816583e-10,
+        "min_gram_eigenvalue": -1.2754489144625264e-09,
+        "output_normalization_error": 0.0
+      }
+    }
+  },
+  {
+    "h": "1",
+    "j": 1,
+    "N": 2,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.33333333328609144,
+        "scaled_primal_objective": 1.0000000002834517,
+        "scaled_dual_objective": 1.0000000008374477,
+        "absolute_primal_dual_gap": 5.539959602174349e-10,
+        "min_interpolation_slack": -8.038174570401679e-10,
+        "min_gram_eigenvalue": -1.22336592047318e-09,
+        "output_normalization_error": 1.1102230246251565e-16
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.33333333328609144,
+        "scaled_primal_objective": 1.0000000002834517,
+        "scaled_dual_objective": 1.0000000008374477,
+        "absolute_primal_dual_gap": 5.539959602174349e-10,
+        "min_interpolation_slack": -8.038174570401679e-10,
+        "min_gram_eigenvalue": -1.22336592047318e-09,
+        "output_normalization_error": 1.1102230246251565e-16
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.33333333328609144,
+        "scaled_primal_objective": 1.0000000002834517,
+        "scaled_dual_objective": 1.0000000008374477,
+        "absolute_primal_dual_gap": 5.539959602174349e-10,
+        "min_interpolation_slack": -8.038174570401679e-10,
+        "min_gram_eigenvalue": -1.22336592047318e-09,
+        "output_normalization_error": 1.1102230246251565e-16
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.30391447251021175,
+        "scaled_primal_objective": 1.202969806094524,
+        "scaled_dual_objective": 1.2029698060980965,
+        "absolute_primal_dual_gap": 3.5724756486388287e-12,
+        "min_interpolation_slack": -1.4085399513419361e-11,
+        "min_gram_eigenvalue": -1.281805559935985e-10,
+        "output_normalization_error": 5.413891557282113e-12
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.30391447251021175,
+        "scaled_primal_objective": 1.202969806094524,
+        "scaled_dual_objective": 1.2029698060980965,
+        "absolute_primal_dual_gap": 3.5724756486388287e-12,
+        "min_interpolation_slack": -1.4085399513419361e-11,
+        "min_gram_eigenvalue": -1.281805559935985e-10,
+        "output_normalization_error": 5.413891557282113e-12
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.33333333328609144,
+        "scaled_primal_objective": 1.0000000002834517,
+        "scaled_dual_objective": 1.0000000008374477,
+        "absolute_primal_dual_gap": 5.539959602174349e-10,
+        "min_interpolation_slack": -8.038174570401679e-10,
+        "min_gram_eigenvalue": -1.22336592047318e-09,
+        "output_normalization_error": 1.1102230246251565e-16
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.33333333328609144,
+        "scaled_primal_objective": 1.0000000002834517,
+        "scaled_dual_objective": 1.0000000008374477,
+        "absolute_primal_dual_gap": 5.539959602174349e-10,
+        "min_interpolation_slack": -8.038174570401679e-10,
+        "min_gram_eigenvalue": -1.22336592047318e-09,
+        "output_normalization_error": 1.1102230246251565e-16
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.33333333328609144,
+        "scaled_primal_objective": 1.0000000002834517,
+        "scaled_dual_objective": 1.0000000008374477,
+        "absolute_primal_dual_gap": 5.539959602174349e-10,
+        "min_interpolation_slack": -8.038174570401679e-10,
+        "min_gram_eigenvalue": -1.22336592047318e-09,
+        "output_normalization_error": 1.1102230246251565e-16
+      }
+    }
+  },
+  {
+    "h": "1",
+    "j": 1,
+    "N": 4,
+    "arms": {
+      "GD": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.1999999984464321,
+        "scaled_primal_objective": 1.000000015535679,
+        "scaled_dual_objective": 1.0000000153592354,
+        "absolute_primal_dual_gap": 1.7644352645618255e-10,
+        "min_interpolation_slack": -1.0102677583390118e-09,
+        "min_gram_eigenvalue": -1.8114511282371196e-09,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.18181818176102882,
+        "scaled_primal_objective": 1.2100000007607068,
+        "scaled_dual_objective": 1.2100000007648608,
+        "absolute_primal_dual_gap": 4.154010468937486e-12,
+        "min_interpolation_slack": -1.1172485159249845e-10,
+        "min_gram_eigenvalue": -1.556611944261098e-10,
+        "output_normalization_error": 0.0
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.18181818176102882,
+        "scaled_primal_objective": 1.2100000007607068,
+        "scaled_dual_objective": 1.2100000007648608,
+        "absolute_primal_dual_gap": 4.154010468937486e-12,
+        "min_interpolation_slack": -1.1172485159249845e-10,
+        "min_gram_eigenvalue": -1.556611944261098e-10,
+        "output_normalization_error": 0.0
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.16666666591101365,
+        "scaled_primal_objective": 1.4400000130576847,
+        "scaled_dual_objective": 1.440000013250663,
+        "absolute_primal_dual_gap": 1.9297830000652993e-10,
+        "min_interpolation_slack": -2.7885418418804875e-09,
+        "min_gram_eigenvalue": -1.7278232207951216e-09,
+        "output_normalization_error": 0.0
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.16666666591101365,
+        "scaled_primal_objective": 1.4400000130576847,
+        "scaled_dual_objective": 1.440000013250663,
+        "absolute_primal_dual_gap": 1.9297830000652993e-10,
+        "min_interpolation_slack": -2.7885418418804875e-09,
+        "min_gram_eigenvalue": -1.7278232207951216e-09,
+        "output_normalization_error": 0.0
+      },
+      "one_pair_later": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.1999999984464321,
+        "scaled_primal_objective": 1.000000015535679,
+        "scaled_dual_objective": 1.0000000153592354,
+        "absolute_primal_dual_gap": 1.7644352645618255e-10,
+        "min_interpolation_slack": -1.0102677583390118e-09,
+        "min_gram_eigenvalue": -1.8114511282371196e-09,
+        "output_normalization_error": 0.0
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.19047618995366414,
+        "scaled_primal_objective": 1.1025000060488952,
+        "scaled_dual_objective": 1.102500006049271,
+        "absolute_primal_dual_gap": 3.7569947153315297e-13,
+        "min_interpolation_slack": -1.1773462205155738e-09,
+        "min_gram_eigenvalue": -1.2406417202321455e-09,
+        "output_normalization_error": 0.0
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.2499999989070299,
+        "scaled_primal_objective": 0.640000005596007,
+        "scaled_dual_objective": 0.6400000055626334,
+        "absolute_primal_dual_gap": 3.337363718713959e-11,
+        "min_interpolation_slack": -1.9623835889603924e-10,
+        "min_gram_eigenvalue": -5.750832227596282e-10,
+        "output_normalization_error": 0.0
+      }
+    }
+  },
+  {
+    "h": "1",
+    "j": 1,
+    "N": 8,
+    "arms": {
+      "GD": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.11111110853918178,
+        "scaled_primal_objective": 1.0000000462947296,
+        "scaled_dual_objective": 1.0000000480131273,
+        "absolute_primal_dual_gap": 1.7183976463996942e-09,
+        "min_interpolation_slack": -1.5901425731712493e-09,
+        "min_gram_eigenvalue": -1.0819848378056682e-09,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.09523809518721216,
+        "scaled_primal_objective": 1.361111112565519,
+        "scaled_dual_objective": 1.3611111125959114,
+        "absolute_primal_dual_gap": 3.039235529911366e-11,
+        "min_interpolation_slack": -5.635736322062712e-11,
+        "min_gram_eigenvalue": -1.193207748074392e-10,
+        "output_normalization_error": 8.881784197001252e-16
+      },
+      "terminal_pair": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.10526315478444909,
+        "scaled_primal_objective": 1.1141975967082245,
+        "scaled_dual_objective": 1.1141975987433592,
+        "absolute_primal_dual_gap": 2.0351347274072396e-09,
+        "min_interpolation_slack": -2.346794980567779e-09,
+        "min_gram_eigenvalue": -1.5600442846734091e-09,
+        "output_normalization_error": 0.0
+      },
+      "immediate": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.09090908885647254,
+        "scaled_primal_objective": 1.493827227951485,
+        "scaled_dual_objective": 1.49382722819923,
+        "absolute_primal_dual_gap": 2.4774493567747413e-10,
+        "min_interpolation_slack": -1.7251495787462545e-09,
+        "min_gram_eigenvalue": -1.531289756637154e-09,
+        "output_normalization_error": 0.0
+      },
+      "half_prefix": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.09090908885647254,
+        "scaled_primal_objective": 1.493827227951485,
+        "scaled_dual_objective": 1.49382722819923,
+        "absolute_primal_dual_gap": 2.4774493567747413e-10,
+        "min_interpolation_slack": -1.7251495787462545e-09,
+        "min_gram_eigenvalue": -1.531289756637154e-09,
+        "output_normalization_error": 0.0
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.09999999993850278,
+        "scaled_primal_objective": 1.2345679027530179,
+        "scaled_dual_objective": 1.2345679027939038,
+        "absolute_primal_dual_gap": 4.0885961283265715e-11,
+        "min_interpolation_slack": -5.012101844670269e-11,
+        "min_gram_eigenvalue": -3.6105718154198275e-11,
+        "output_normalization_error": 0.0
+      },
+      "half_increment": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.10256410045303035,
+        "scaled_primal_objective": 1.1736111594238794,
+        "scaled_dual_objective": 1.1736111605573378,
+        "absolute_primal_dual_gap": 1.1334584382183266e-09,
+        "min_interpolation_slack": -2.691970202306493e-09,
+        "min_gram_eigenvalue": -6.178887877628293e-09,
+        "output_normalization_error": 3.948619209381832e-12
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.09999999933692495,
+        "scaled_primal_objective": 1.2345679176067919,
+        "scaled_dual_objective": 1.2345679177342566,
+        "absolute_primal_dual_gap": 1.2746470545721422e-10,
+        "min_interpolation_slack": -4.979827661344416e-10,
+        "min_gram_eigenvalue": -2.603941789401899e-09,
+        "output_normalization_error": 8.881784197001252e-16
+      }
+    }
+  },
+  {
+    "h": "1.221",
+    "j": 1,
+    "N": 2,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.29052876235819025,
+        "scaled_primal_objective": 0.9999999999262185,
+        "scaled_dual_objective": 0.9999999999548004,
+        "absolute_primal_dual_gap": 2.8581914612857418e-11,
+        "min_interpolation_slack": -2.2390655995963016e-10,
+        "min_gram_eigenvalue": -1.476969211969536e-10,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.29052876235819025,
+        "scaled_primal_objective": 0.9999999999262185,
+        "scaled_dual_objective": 0.9999999999548004,
+        "absolute_primal_dual_gap": 2.8581914612857418e-11,
+        "min_interpolation_slack": -2.2390655995963016e-10,
+        "min_gram_eigenvalue": -1.476969211969536e-10,
+        "output_normalization_error": 0.0
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.29052876235819025,
+        "scaled_primal_objective": 0.9999999999262185,
+        "scaled_dual_objective": 0.9999999999548004,
+        "absolute_primal_dual_gap": 2.8581914612857418e-11,
+        "min_interpolation_slack": -2.2390655995963016e-10,
+        "min_gram_eigenvalue": -1.476969211969536e-10,
+        "output_normalization_error": 0.0
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.2877048525323944,
+        "scaled_primal_objective": 1.0197269427536526,
+        "scaled_dual_objective": 1.0197269427602362,
+        "absolute_primal_dual_gap": 6.583622536027178e-12,
+        "min_interpolation_slack": -5.923328494361613e-11,
+        "min_gram_eigenvalue": 1.648176265210186e-10,
+        "output_normalization_error": 5.6593618680267355e-12
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.2877048525323944,
+        "scaled_primal_objective": 1.0197269427536526,
+        "scaled_dual_objective": 1.0197269427602362,
+        "absolute_primal_dual_gap": 6.583622536027178e-12,
+        "min_interpolation_slack": -5.923328494361613e-11,
+        "min_gram_eigenvalue": 1.648176265210186e-10,
+        "output_normalization_error": 5.6593618680267355e-12
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.29052876235819025,
+        "scaled_primal_objective": 0.9999999999262185,
+        "scaled_dual_objective": 0.9999999999548004,
+        "absolute_primal_dual_gap": 2.8581914612857418e-11,
+        "min_interpolation_slack": -2.2390655995963016e-10,
+        "min_gram_eigenvalue": -1.476969211969536e-10,
+        "output_normalization_error": 0.0
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.29052876235819025,
+        "scaled_primal_objective": 0.9999999999262185,
+        "scaled_dual_objective": 0.9999999999548004,
+        "absolute_primal_dual_gap": 2.8581914612857418e-11,
+        "min_interpolation_slack": -2.2390655995963016e-10,
+        "min_gram_eigenvalue": -1.476969211969536e-10,
+        "output_normalization_error": 0.0
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.29052876235819025,
+        "scaled_primal_objective": 0.9999999999262185,
+        "scaled_dual_objective": 0.9999999999548004,
+        "absolute_primal_dual_gap": 2.8581914612857418e-11,
+        "min_interpolation_slack": -2.2390655995963016e-10,
+        "min_gram_eigenvalue": -1.476969211969536e-10,
+        "output_normalization_error": 0.0
+      }
+    }
+  },
+  {
+    "h": "1.221",
+    "j": 1,
+    "N": 4,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.1699524132649929,
+        "scaled_primal_objective": 1.0000000006975633,
+        "scaled_dual_objective": 1.000000000690846,
+        "absolute_primal_dual_gap": 6.717293388192047e-12,
+        "min_interpolation_slack": -2.093001327807542e-10,
+        "min_gram_eigenvalue": -7.37256060661341e-11,
+        "output_normalization_error": 2.886579864025407e-15
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.15940065314497093,
+        "scaled_primal_objective": 1.1367749076293152,
+        "scaled_dual_objective": 1.1367749076057807,
+        "absolute_primal_dual_gap": 2.3534507676004068e-11,
+        "min_interpolation_slack": -8.816072316619739e-10,
+        "min_gram_eigenvalue": -8.160147676446289e-10,
+        "output_normalization_error": 0.0
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.15940065314497093,
+        "scaled_primal_objective": 1.1367749076293152,
+        "scaled_dual_objective": 1.1367749076057807,
+        "absolute_primal_dual_gap": 2.3534507676004068e-11,
+        "min_interpolation_slack": -8.816072316619739e-10,
+        "min_gram_eigenvalue": -8.160147676446289e-10,
+        "output_normalization_error": 0.0
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.15008254529118906,
+        "scaled_primal_objective": 1.282313749726657,
+        "scaled_dual_objective": 1.2823137497050978,
+        "absolute_primal_dual_gap": 2.155919887059099e-11,
+        "min_interpolation_slack": -2.1875923295056054e-10,
+        "min_gram_eigenvalue": -1.6923253045164878e-10,
+        "output_normalization_error": 1.1102230246251565e-16
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.15008254529118906,
+        "scaled_primal_objective": 1.282313749726657,
+        "scaled_dual_objective": 1.2823137497050978,
+        "absolute_primal_dual_gap": 2.155919887059099e-11,
+        "min_interpolation_slack": -2.1875923295056054e-10,
+        "min_gram_eigenvalue": -1.6923253045164878e-10,
+        "output_normalization_error": 1.1102230246251565e-16
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.1699524132649929,
+        "scaled_primal_objective": 1.0000000006975633,
+        "scaled_dual_objective": 1.000000000690846,
+        "absolute_primal_dual_gap": 6.717293388192047e-12,
+        "min_interpolation_slack": -2.093001327807542e-10,
+        "min_gram_eigenvalue": -7.37256060661341e-11,
+        "output_normalization_error": 2.886579864025407e-15
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.16450750557444824,
+        "scaled_primal_objective": 1.0672919590285899,
+        "scaled_dual_objective": 1.067291959007654,
+        "absolute_primal_dual_gap": 2.0935919664566427e-11,
+        "min_interpolation_slack": -3.2874947208938465e-10,
+        "min_gram_eigenvalue": -8.971483841218723e-11,
+        "output_normalization_error": 0.0
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.2144542126950507,
+        "scaled_primal_objective": 0.6280374017126776,
+        "scaled_dual_objective": 0.6280374017542723,
+        "absolute_primal_dual_gap": 4.159461663988395e-11,
+        "min_interpolation_slack": -1.335703103677588e-09,
+        "min_gram_eigenvalue": -4.5562947502055466e-10,
+        "output_normalization_error": 0.0
+      }
+    }
+  },
+  {
+    "h": "1.221",
+    "j": 1,
+    "N": 8,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.09286775531009465,
+        "scaled_primal_objective": 1.0000000216418017,
+        "scaled_dual_objective": 1.0000000218691654,
+        "absolute_primal_dual_gap": 2.2736368343601043e-10,
+        "min_interpolation_slack": -4.936109299080726e-10,
+        "min_gram_eigenvalue": -2.4425977252305085e-10,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.08377665086041335,
+        "scaled_primal_objective": 1.2288076801742536,
+        "scaled_dual_objective": 1.228807680462924,
+        "absolute_primal_dual_gap": 2.886704209004165e-10,
+        "min_interpolation_slack": -4.3898729096270017e-10,
+        "min_gram_eigenvalue": -4.237720313179496e-10,
+        "output_normalization_error": 0.0
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.08962581116668485,
+        "scaled_primal_objective": 1.0736524206779134,
+        "scaled_dual_objective": 1.0736524209506197,
+        "absolute_primal_dual_gap": 2.7270630198472645e-10,
+        "min_interpolation_slack": -5.778961753577505e-10,
+        "min_gram_eigenvalue": -1.1032126614117209e-10,
+        "output_normalization_error": 0.0
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.08112932002007117,
+        "scaled_primal_objective": 1.3103105394563723,
+        "scaled_dual_objective": 1.3103105395313794,
+        "absolute_primal_dual_gap": 7.500711163288543e-11,
+        "min_interpolation_slack": -9.785372512283175e-11,
+        "min_gram_eigenvalue": -9.831409843418795e-11,
+        "output_normalization_error": 0.0
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.08112932002007117,
+        "scaled_primal_objective": 1.3103105394563723,
+        "scaled_dual_objective": 1.3103105395313794,
+        "absolute_primal_dual_gap": 7.500711163288543e-11,
+        "min_interpolation_slack": -9.785372512283175e-11,
+        "min_gram_eigenvalue": -9.831409843418795e-11,
+        "output_normalization_error": 0.0
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.08660258044900149,
+        "scaled_primal_objective": 1.149921624271723,
+        "scaled_dual_objective": 1.149921624395015,
+        "absolute_primal_dual_gap": 1.2329204324146303e-10,
+        "min_interpolation_slack": -2.081024241817886e-10,
+        "min_gram_eigenvalue": -2.959546994958667e-11,
+        "output_normalization_error": 0.0
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.08808826372983021,
+        "scaled_primal_objective": 1.111459920312616,
+        "scaled_dual_objective": 1.111459920535006,
+        "absolute_primal_dual_gap": 2.2238988428568973e-10,
+        "min_interpolation_slack": -4.164473210721553e-10,
+        "min_gram_eigenvalue": -1.5353010173631207e-10,
+        "output_normalization_error": 0.0
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.09004952709730746,
+        "scaled_primal_objective": 1.0635723379000541,
+        "scaled_dual_objective": 1.0635723379356905,
+        "absolute_primal_dual_gap": 3.5636382733628125e-11,
+        "min_interpolation_slack": -1.878464050975026e-11,
+        "min_gram_eigenvalue": -4.486147214219956e-11,
+        "output_normalization_error": 0.0
+      }
+    }
+  },
+  {
+    "h": "1.5",
+    "j": 1,
+    "N": 2,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.24999999986917976,
+        "scaled_primal_objective": 1.000000001046562,
+        "scaled_dual_objective": 1.0000000009633678,
+        "absolute_primal_dual_gap": 8.319411826107626e-11,
+        "min_interpolation_slack": -4.933424779807183e-10,
+        "min_gram_eigenvalue": -1.8586893310274328e-09,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.24999999986917976,
+        "scaled_primal_objective": 1.000000001046562,
+        "scaled_dual_objective": 1.0000000009633678,
+        "absolute_primal_dual_gap": 8.319411826107626e-11,
+        "min_interpolation_slack": -4.933424779807183e-10,
+        "min_gram_eigenvalue": -1.8586893310274328e-09,
+        "output_normalization_error": 0.0
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.24999999986917976,
+        "scaled_primal_objective": 1.000000001046562,
+        "scaled_dual_objective": 1.0000000009633678,
+        "absolute_primal_dual_gap": 8.319411826107626e-11,
+        "min_interpolation_slack": -4.933424779807183e-10,
+        "min_gram_eigenvalue": -1.8586893310274328e-09,
+        "output_normalization_error": 0.0
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.29999999966986257,
+        "scaled_primal_objective": 0.6944444459728586,
+        "scaled_dual_objective": 0.6944444460253302,
+        "absolute_primal_dual_gap": 5.2471582634439073e-11,
+        "min_interpolation_slack": -4.160993771762378e-11,
+        "min_gram_eigenvalue": -3.76128326234719e-10,
+        "output_normalization_error": 8.881784197001252e-16
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.29999999966986257,
+        "scaled_primal_objective": 0.6944444459728586,
+        "scaled_dual_objective": 0.6944444460253302,
+        "absolute_primal_dual_gap": 5.2471582634439073e-11,
+        "min_interpolation_slack": -4.160993771762378e-11,
+        "min_gram_eigenvalue": -3.76128326234719e-10,
+        "output_normalization_error": 8.881784197001252e-16
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.24999999986917976,
+        "scaled_primal_objective": 1.000000001046562,
+        "scaled_dual_objective": 1.0000000009633678,
+        "absolute_primal_dual_gap": 8.319411826107626e-11,
+        "min_interpolation_slack": -4.933424779807183e-10,
+        "min_gram_eigenvalue": -1.8586893310274328e-09,
+        "output_normalization_error": 0.0
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.24999999986917976,
+        "scaled_primal_objective": 1.000000001046562,
+        "scaled_dual_objective": 1.0000000009633678,
+        "absolute_primal_dual_gap": 8.319411826107626e-11,
+        "min_interpolation_slack": -4.933424779807183e-10,
+        "min_gram_eigenvalue": -1.8586893310274328e-09,
+        "output_normalization_error": 0.0
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.24999999986917976,
+        "scaled_primal_objective": 1.000000001046562,
+        "scaled_dual_objective": 1.0000000009633678,
+        "absolute_primal_dual_gap": 8.319411826107626e-11,
+        "min_interpolation_slack": -4.933424779807183e-10,
+        "min_gram_eigenvalue": -1.8586893310274328e-09,
+        "output_normalization_error": 0.0
+      }
+    }
+  },
+  {
+    "h": "1.5",
+    "j": 1,
+    "N": 4,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.14285714267552183,
+        "scaled_primal_objective": 1.0000000025426945,
+        "scaled_dual_objective": 1.0000000024861164,
+        "absolute_primal_dual_gap": 5.65780755579226e-11,
+        "min_interpolation_slack": -5.523483892488912e-10,
+        "min_gram_eigenvalue": -2.2990905344983524e-10,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.13793103385002736,
+        "scaled_primal_objective": 1.0727040914742874,
+        "scaled_dual_objective": 1.0727040911299406,
+        "absolute_primal_dual_gap": 3.4434677331773855e-10,
+        "min_interpolation_slack": -1.091514656437198e-09,
+        "min_gram_eigenvalue": -5.852317457142657e-10,
+        "output_normalization_error": 1.1102230246251565e-16
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.13793103385002736,
+        "scaled_primal_objective": 1.0727040914742874,
+        "scaled_dual_objective": 1.0727040911299406,
+        "absolute_primal_dual_gap": 3.4434677331773855e-10,
+        "min_interpolation_slack": -1.091514656437198e-09,
+        "min_gram_eigenvalue": -5.852317457142657e-10,
+        "output_normalization_error": 1.1102230246251565e-16
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.13333333313417978,
+        "scaled_primal_objective": 1.1479591871027717,
+        "scaled_dual_objective": 1.147959187035126,
+        "absolute_primal_dual_gap": 6.764566684580586e-11,
+        "min_interpolation_slack": -3.0057267785821296e-10,
+        "min_gram_eigenvalue": -1.5121666030854566e-10,
+        "output_normalization_error": 1.9984014443252818e-15
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.13333333313417978,
+        "scaled_primal_objective": 1.1479591871027717,
+        "scaled_dual_objective": 1.147959187035126,
+        "absolute_primal_dual_gap": 6.764566684580586e-11,
+        "min_interpolation_slack": -3.0057267785821296e-10,
+        "min_gram_eigenvalue": -1.5121666030854566e-10,
+        "output_normalization_error": 1.9984014443252818e-15
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.14285714267552183,
+        "scaled_primal_objective": 1.0000000025426945,
+        "scaled_dual_objective": 1.0000000024861164,
+        "absolute_primal_dual_gap": 5.65780755579226e-11,
+        "min_interpolation_slack": -5.523483892488912e-10,
+        "min_gram_eigenvalue": -2.2990905344983524e-10,
+        "output_normalization_error": 0.0
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.1403508769514651,
+        "scaled_primal_objective": 1.0360331668309408,
+        "scaled_dual_objective": 1.0360331667540272,
+        "absolute_primal_dual_gap": 7.691358661077174e-11,
+        "min_interpolation_slack": -5.677645020796263e-10,
+        "min_gram_eigenvalue": -2.4571601389186913e-10,
+        "output_normalization_error": 0.0
+      },
+      "double_increment": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.18181817954988153,
+        "scaled_primal_objective": 0.6173469541791211,
+        "scaled_dual_objective": 0.617346954301965,
+        "absolute_primal_dual_gap": 1.2284384620642186e-10,
+        "min_interpolation_slack": -5.52391077324188e-10,
+        "min_gram_eigenvalue": -1.1209006327533824e-09,
+        "output_normalization_error": 0.0
+      }
+    }
+  },
+  {
+    "h": "1.5",
+    "j": 1,
+    "N": 8,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.07692307679775394,
+        "scaled_primal_objective": 1.0000000032583976,
+        "scaled_dual_objective": 1.0000000033072167,
+        "absolute_primal_dual_gap": 4.8819170928027233e-11,
+        "min_interpolation_slack": -6.41944275514561e-11,
+        "min_gram_eigenvalue": -1.9826536912731556e-11,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.07272727247788709,
+        "scaled_primal_objective": 1.118713025423731,
+        "scaled_dual_objective": 1.118713025452604,
+        "absolute_primal_dual_gap": 2.8873126112216596e-11,
+        "min_interpolation_slack": -1.2496759183022732e-10,
+        "min_gram_eigenvalue": -3.218848634466003e-10,
+        "output_normalization_error": 2.220446049250313e-15
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.07547169769620111,
+        "scaled_primal_objective": 1.0388313724265288,
+        "scaled_dual_objective": 1.0388313726270302,
+        "absolute_primal_dual_gap": 2.0050139326599492e-10,
+        "min_interpolation_slack": -2.2433366275720346e-10,
+        "min_gram_eigenvalue": -2.390148517170465e-10,
+        "output_normalization_error": 0.0
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.07142857126237226,
+        "scaled_primal_objective": 1.1597633190065146,
+        "scaled_dual_objective": 1.1597633190450751,
+        "absolute_primal_dual_gap": 3.856048813588586e-11,
+        "min_interpolation_slack": -9.261569289265026e-11,
+        "min_gram_eigenvalue": -1.1029474828643807e-10,
+        "output_normalization_error": 2.6645352591003757e-15
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.07142857126237226,
+        "scaled_primal_objective": 1.1597633190065146,
+        "scaled_dual_objective": 1.1597633190450751,
+        "absolute_primal_dual_gap": 3.856048813588586e-11,
+        "min_interpolation_slack": -9.261569289265026e-11,
+        "min_gram_eigenvalue": -1.1029474828643807e-10,
+        "output_normalization_error": 2.6645352591003757e-15
+      },
+      "one_pair_later": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.07407407200654678,
+        "scaled_primal_objective": 1.0784024270638188,
+        "scaled_dual_objective": 1.0784024274707862,
+        "absolute_primal_dual_gap": 4.0696734870948603e-10,
+        "min_interpolation_slack": -1.004869298881772e-09,
+        "min_gram_eigenvalue": -9.404371307423051e-11,
+        "output_normalization_error": 0.0
+      },
+      "half_increment": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.07476635322144483,
+        "scaled_primal_objective": 1.0585244626142207,
+        "scaled_dual_objective": 1.0585244629688817,
+        "absolute_primal_dual_gap": 3.546609672611112e-10,
+        "min_interpolation_slack": -9.591691885191267e-10,
+        "min_gram_eigenvalue": -3.529955576315032e-10,
+        "output_normalization_error": 0.0
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.07999999940739565,
+        "scaled_primal_objective": 0.9245562267151526,
+        "scaled_dual_objective": 0.9245562267720491,
+        "absolute_primal_dual_gap": 5.68964875213851e-11,
+        "min_interpolation_slack": -2.6336821612460426e-11,
+        "min_gram_eigenvalue": -1.6219374789246375e-11,
+        "output_normalization_error": 0.0
+      }
+    }
+  },
+  {
+    "h": "1.6",
+    "j": 2,
+    "N": 2,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.35999999983250974,
+        "scaled_primal_objective": 0.43741776586711123,
+        "scaled_dual_objective": 0.43741776588520204,
+        "absolute_primal_dual_gap": 1.809080663051077e-11,
+        "min_interpolation_slack": -8.24147416977894e-11,
+        "min_gram_eigenvalue": -3.4875181223940485e-11,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.35999999983250974,
+        "scaled_primal_objective": 0.43741776586711123,
+        "scaled_dual_objective": 0.43741776588520204,
+        "absolute_primal_dual_gap": 1.809080663051077e-11,
+        "min_interpolation_slack": -8.24147416977894e-11,
+        "min_gram_eigenvalue": -3.4875181223940485e-11,
+        "output_normalization_error": 0.0
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.35999999983250974,
+        "scaled_primal_objective": 0.43741776586711123,
+        "scaled_dual_objective": 0.43741776588520204,
+        "absolute_primal_dual_gap": 1.809080663051077e-11,
+        "min_interpolation_slack": -8.24147416977894e-11,
+        "min_gram_eigenvalue": -3.4875181223940485e-11,
+        "output_normalization_error": 0.0
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.31999999985648897,
+        "scaled_primal_objective": 0.5536068599069851,
+        "scaled_dual_objective": 0.5536068599511761,
+        "absolute_primal_dual_gap": 4.4190984205272343e-11,
+        "min_interpolation_slack": 5.047851026063199e-11,
+        "min_gram_eigenvalue": -3.2077259002751966e-10,
+        "output_normalization_error": 6.614708780716683e-13
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.35999999983250974,
+        "scaled_primal_objective": 0.43741776586711123,
+        "scaled_dual_objective": 0.43741776588520204,
+        "absolute_primal_dual_gap": 1.809080663051077e-11,
+        "min_interpolation_slack": -8.24147416977894e-11,
+        "min_gram_eigenvalue": -3.4875181223940485e-11,
+        "output_normalization_error": 0.0
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.35999999983250974,
+        "scaled_primal_objective": 0.43741776586711123,
+        "scaled_dual_objective": 0.43741776588520204,
+        "absolute_primal_dual_gap": 1.809080663051077e-11,
+        "min_interpolation_slack": -8.24147416977894e-11,
+        "min_gram_eigenvalue": -3.4875181223940485e-11,
+        "output_normalization_error": 0.0
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.35999999983250974,
+        "scaled_primal_objective": 0.43741776586711123,
+        "scaled_dual_objective": 0.43741776588520204,
+        "absolute_primal_dual_gap": 1.809080663051077e-11,
+        "min_interpolation_slack": -8.24147416977894e-11,
+        "min_gram_eigenvalue": -3.4875181223940485e-11,
+        "output_normalization_error": 0.0
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.35999999983250974,
+        "scaled_primal_objective": 0.43741776586711123,
+        "scaled_dual_objective": 0.43741776588520204,
+        "absolute_primal_dual_gap": 1.809080663051077e-11,
+        "min_interpolation_slack": -8.24147416977894e-11,
+        "min_gram_eigenvalue": -3.4875181223940485e-11,
+        "output_normalization_error": 0.0
+      }
+    }
+  },
+  {
+    "h": "1.6",
+    "j": 2,
+    "N": 4,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.13513513478342273,
+        "scaled_primal_objective": 1.000000005205344,
+        "scaled_dual_objective": 1.0000000050338755,
+        "absolute_primal_dual_gap": 1.714683950382323e-10,
+        "min_interpolation_slack": -9.380767274080881e-10,
+        "min_gram_eigenvalue": -4.3282565686339977e-10,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.13513513478342273,
+        "scaled_primal_objective": 1.000000005205344,
+        "scaled_dual_objective": 1.0000000050338755,
+        "absolute_primal_dual_gap": 1.714683950382323e-10,
+        "min_interpolation_slack": -9.380767274080881e-10,
+        "min_gram_eigenvalue": -4.3282565686339977e-10,
+        "output_normalization_error": 0.0
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.13513513478342273,
+        "scaled_primal_objective": 1.000000005205344,
+        "scaled_dual_objective": 1.0000000050338755,
+        "absolute_primal_dual_gap": 1.714683950382323e-10,
+        "min_interpolation_slack": -9.380767274080881e-10,
+        "min_gram_eigenvalue": -4.3282565686339977e-10,
+        "output_normalization_error": 0.0
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.13333333277449178,
+        "scaled_primal_objective": 1.0272096506852184,
+        "scaled_dual_objective": 1.02720965075126,
+        "absolute_primal_dual_gap": 6.604161661982744e-11,
+        "min_interpolation_slack": -2.37645458867064e-10,
+        "min_gram_eigenvalue": -3.964610302616529e-11,
+        "output_normalization_error": 0.0
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.13793103412927687,
+        "scaled_primal_objective": 0.9598703482360905,
+        "scaled_dual_objective": 0.9598703482787709,
+        "absolute_primal_dual_gap": 4.2680414757967355e-11,
+        "min_interpolation_slack": -9.651435206592396e-11,
+        "min_gram_eigenvalue": -3.425546091691954e-11,
+        "output_normalization_error": 2.6645352591003757e-15
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.13513513478342273,
+        "scaled_primal_objective": 1.000000005205344,
+        "scaled_dual_objective": 1.0000000050338755,
+        "absolute_primal_dual_gap": 1.714683950382323e-10,
+        "min_interpolation_slack": -9.380767274080881e-10,
+        "min_gram_eigenvalue": -4.3282565686339977e-10,
+        "output_normalization_error": 0.0
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.13513513478342273,
+        "scaled_primal_objective": 1.000000005205344,
+        "scaled_dual_objective": 1.0000000050338755,
+        "absolute_primal_dual_gap": 1.714683950382323e-10,
+        "min_interpolation_slack": -9.380767274080881e-10,
+        "min_gram_eigenvalue": -4.3282565686339977e-10,
+        "output_normalization_error": 0.0
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.13513513478342273,
+        "scaled_primal_objective": 1.000000005205344,
+        "scaled_dual_objective": 1.0000000050338755,
+        "absolute_primal_dual_gap": 1.714683950382323e-10,
+        "min_interpolation_slack": -9.380767274080881e-10,
+        "min_gram_eigenvalue": -4.3282565686339977e-10,
+        "output_normalization_error": 0.0
+      }
+    }
+  },
+  {
+    "h": "1.6",
+    "j": 2,
+    "N": 6,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.09433962181021935,
+        "scaled_primal_objective": 1.0000000176233501,
+        "scaled_dual_objective": 1.0000000179156803,
+        "absolute_primal_dual_gap": 2.9233016007879087e-10,
+        "min_interpolation_slack": -6.040998812295584e-10,
+        "min_gram_eigenvalue": -2.2066638813506666e-10,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.09259259061912388,
+        "scaled_primal_objective": 1.0380918918832727,
+        "scaled_dual_objective": 1.0380918926431397,
+        "absolute_primal_dual_gap": 7.598670581643319e-10,
+        "min_interpolation_slack": -1.6606405139896196e-09,
+        "min_gram_eigenvalue": -8.485213201114187e-10,
+        "output_normalization_error": 1.1102230246251565e-16
+      },
+      "terminal_pair": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.09259259061912388,
+        "scaled_primal_objective": 1.0380918918832727,
+        "scaled_dual_objective": 1.0380918926431397,
+        "absolute_primal_dual_gap": 7.598670581643319e-10,
+        "min_interpolation_slack": -1.6606405139896196e-09,
+        "min_gram_eigenvalue": -8.485213201114187e-10,
+        "output_normalization_error": 1.1102230246251565e-16
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.0892857142329082,
+        "scaled_primal_objective": 1.1164115356744169,
+        "scaled_dual_objective": 1.116411535695387,
+        "absolute_primal_dual_gap": 2.0970114533724882e-11,
+        "min_interpolation_slack": -5.2444271148033295e-11,
+        "min_gram_eigenvalue": -1.0031537580786527e-10,
+        "output_normalization_error": 8.881784197001252e-16
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.09090909086283963,
+        "scaled_primal_objective": 1.0768956935130016,
+        "scaled_dual_objective": 1.0768956935343446,
+        "absolute_primal_dual_gap": 2.134292742539401e-11,
+        "min_interpolation_slack": -4.299671729768306e-11,
+        "min_gram_eigenvalue": -1.210038886073007e-10,
+        "output_normalization_error": 0.0
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.09433962181021935,
+        "scaled_primal_objective": 1.0000000176233501,
+        "scaled_dual_objective": 1.0000000179156803,
+        "absolute_primal_dual_gap": 2.9233016007879087e-10,
+        "min_interpolation_slack": -6.040998812295584e-10,
+        "min_gram_eigenvalue": -2.2066638813506666e-10,
+        "output_normalization_error": 0.0
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.09345794258181904,
+        "scaled_primal_objective": 1.0189569534663703,
+        "scaled_dual_objective": 1.0189569541426922,
+        "absolute_primal_dual_gap": 6.763218873828691e-10,
+        "min_interpolation_slack": -9.812135548514789e-10,
+        "min_gram_eigenvalue": -2.9368677957117786e-10,
+        "output_normalization_error": 0.0
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.11111110937338381,
+        "scaled_primal_objective": 0.7208971389605415,
+        "scaled_dual_objective": 0.7208971393326258,
+        "absolute_primal_dual_gap": 3.720842522980661e-10,
+        "min_interpolation_slack": -2.509612517798132e-10,
+        "min_gram_eigenvalue": -2.5078016686723507e-10,
+        "output_normalization_error": 0.0
+      }
+    }
+  },
+  {
+    "h": "1.6",
+    "j": 2,
+    "N": 10,
+    "arms": {
+      "GD": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.05882352642010492,
+        "scaled_primal_objective": 1.0000001017164404,
+        "scaled_dual_objective": 1.0000001022211922,
+        "absolute_primal_dual_gap": 5.047517959155812e-10,
+        "min_interpolation_slack": -9.898162289800894e-10,
+        "min_gram_eigenvalue": 1.2321754809628507e-09,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.05681818167718657,
+        "scaled_primal_objective": 1.071833915354149,
+        "scaled_dual_objective": 1.071833915350157,
+        "absolute_primal_dual_gap": 3.991917907342213e-12,
+        "min_interpolation_slack": -4.7953863102634386e-11,
+        "min_gram_eigenvalue": -6.259515365094179e-11,
+        "output_normalization_error": 0.0
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.058139534769333985,
+        "scaled_primal_objective": 1.0236678240972457,
+        "scaled_dual_objective": 1.0236678240933814,
+        "absolute_primal_dual_gap": 3.86424225951032e-12,
+        "min_interpolation_slack": -3.612132815078439e-11,
+        "min_gram_eigenvalue": -1.0464189472668093e-10,
+        "output_normalization_error": 3.419486915845482e-14
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.05555555542869164,
+        "scaled_primal_objective": 1.1211072715561965,
+        "scaled_dual_objective": 1.1211072715537387,
+        "absolute_primal_dual_gap": 2.4578117319151715e-12,
+        "min_interpolation_slack": -4.617062288048146e-11,
+        "min_gram_eigenvalue": -2.4321077894205388e-11,
+        "output_normalization_error": 3.3306690738754696e-15
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.05617977514721025,
+        "scaled_primal_objective": 1.0963321851485859,
+        "scaled_dual_objective": 1.0963321851512904,
+        "absolute_primal_dual_gap": 2.7045032879868813e-12,
+        "min_interpolation_slack": -4.6267434328228774e-11,
+        "min_gram_eigenvalue": -5.0478735208773964e-12,
+        "output_normalization_error": 3.1086244689504383e-15
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.05747126305113374,
+        "scaled_primal_objective": 1.0476125047495812,
+        "scaled_dual_objective": 1.0476125046811515,
+        "absolute_primal_dual_gap": 6.842970634579615e-11,
+        "min_interpolation_slack": -4.3704773133868e-10,
+        "min_gram_eigenvalue": -3.727081124625549e-10,
+        "output_normalization_error": 0.0
+      },
+      "half_increment": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.05780346477098737,
+        "scaled_primal_objective": 1.035605659490375,
+        "scaled_dual_objective": 1.03560565942276,
+        "absolute_primal_dual_gap": 6.761502469032621e-11,
+        "min_interpolation_slack": -1.1463989757487525e-09,
+        "min_gram_eigenvalue": -8.676758477946656e-10,
+        "output_normalization_error": 0.0
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.06172839482296936,
+        "scaled_primal_objective": 0.908096892837998,
+        "scaled_dual_objective": 0.9080968928672362,
+        "absolute_primal_dual_gap": 2.923816744271335e-11,
+        "min_interpolation_slack": -6.176614775199596e-12,
+        "min_gram_eigenvalue": -1.946759100128703e-10,
+        "output_normalization_error": 0.0
+      }
+    }
+  },
+  {
+    "h": "1.75",
+    "j": 6,
+    "N": 2,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.5624999994981296,
+        "scaled_primal_objective": 0.15607376952099597,
+        "scaled_dual_objective": 0.15607376950991705,
+        "absolute_primal_dual_gap": 1.1078915562734437e-11,
+        "min_interpolation_slack": 1.297421059476278e-10,
+        "min_gram_eigenvalue": -9.056946545326781e-11,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.5624999994981296,
+        "scaled_primal_objective": 0.15607376952099597,
+        "scaled_dual_objective": 0.15607376950991705,
+        "absolute_primal_dual_gap": 1.1078915562734437e-11,
+        "min_interpolation_slack": 1.297421059476278e-10,
+        "min_gram_eigenvalue": -9.056946545326781e-11,
+        "output_normalization_error": 0.0
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.5624999994981296,
+        "scaled_primal_objective": 0.15607376952099597,
+        "scaled_dual_objective": 0.15607376950991705,
+        "absolute_primal_dual_gap": 1.1078915562734437e-11,
+        "min_interpolation_slack": 1.297421059476278e-10,
+        "min_gram_eigenvalue": -9.056946545326781e-11,
+        "output_normalization_error": 0.0
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.54687499318467,
+        "scaled_primal_objective": 0.16511968161617768,
+        "scaled_dual_objective": 0.16511968144832562,
+        "absolute_primal_dual_gap": 1.6785206558012078e-10,
+        "min_interpolation_slack": 1.1752017137212079e-09,
+        "min_gram_eigenvalue": -7.522899350258992e-10,
+        "output_normalization_error": 1.9984014443252818e-15
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.5624999994981296,
+        "scaled_primal_objective": 0.15607376952099597,
+        "scaled_dual_objective": 0.15607376950991705,
+        "absolute_primal_dual_gap": 1.1078915562734437e-11,
+        "min_interpolation_slack": 1.297421059476278e-10,
+        "min_gram_eigenvalue": -9.056946545326781e-11,
+        "output_normalization_error": 0.0
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.5624999994981296,
+        "scaled_primal_objective": 0.15607376952099597,
+        "scaled_dual_objective": 0.15607376950991705,
+        "absolute_primal_dual_gap": 1.1078915562734437e-11,
+        "min_interpolation_slack": 1.297421059476278e-10,
+        "min_gram_eigenvalue": -9.056946545326781e-11,
+        "output_normalization_error": 0.0
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.5624999994981296,
+        "scaled_primal_objective": 0.15607376952099597,
+        "scaled_dual_objective": 0.15607376950991705,
+        "absolute_primal_dual_gap": 1.1078915562734437e-11,
+        "min_interpolation_slack": 1.297421059476278e-10,
+        "min_gram_eigenvalue": -9.056946545326781e-11,
+        "output_normalization_error": 0.0
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.5624999994981296,
+        "scaled_primal_objective": 0.15607376952099597,
+        "scaled_dual_objective": 0.15607376950991705,
+        "absolute_primal_dual_gap": 1.1078915562734437e-11,
+        "min_interpolation_slack": 1.297421059476278e-10,
+        "min_gram_eigenvalue": -9.056946545326781e-11,
+        "output_normalization_error": 0.0
+      }
+    }
+  },
+  {
+    "h": "1.75",
+    "j": 6,
+    "N": 12,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.045454545073179954,
+        "scaled_primal_objective": 1.0000000167800824,
+        "scaled_dual_objective": 1.0000000168970191,
+        "absolute_primal_dual_gap": 1.169366825592988e-10,
+        "min_interpolation_slack": -8.328271405844134e-11,
+        "min_gram_eigenvalue": -1.1702141805315006e-10,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.045454545073179954,
+        "scaled_primal_objective": 1.0000000167800824,
+        "scaled_dual_objective": 1.0000000168970191,
+        "absolute_primal_dual_gap": 1.169366825592988e-10,
+        "min_interpolation_slack": -8.328271405844134e-11,
+        "min_gram_eigenvalue": -1.1702141805315006e-10,
+        "output_normalization_error": 0.0
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.045454545073179954,
+        "scaled_primal_objective": 1.0000000167800824,
+        "scaled_dual_objective": 1.0000000168970191,
+        "absolute_primal_dual_gap": 1.169366825592988e-10,
+        "min_interpolation_slack": -8.328271405844134e-11,
+        "min_gram_eigenvalue": -1.1702141805315006e-10,
+        "output_normalization_error": 0.0
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.04395604386514477,
+        "scaled_primal_objective": 1.0693440126871767,
+        "scaled_dual_objective": 1.069344012710894,
+        "absolute_primal_dual_gap": 2.371725038585737e-11,
+        "min_interpolation_slack": -2.6487256832297135e-11,
+        "min_gram_eigenvalue": -9.97763764147125e-12,
+        "output_normalization_error": 1.1102230246251565e-16
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.04469273730977444,
+        "scaled_primal_objective": 1.0343814621843974,
+        "scaled_dual_objective": 1.034381462218079,
+        "absolute_primal_dual_gap": 3.368150203186815e-11,
+        "min_interpolation_slack": -3.086420008457935e-11,
+        "min_gram_eigenvalue": -9.082694737535668e-12,
+        "output_normalization_error": 0.0
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.045454545073179954,
+        "scaled_primal_objective": 1.0000000167800824,
+        "scaled_dual_objective": 1.0000000168970191,
+        "absolute_primal_dual_gap": 1.169366825592988e-10,
+        "min_interpolation_slack": -8.328271405844134e-11,
+        "min_gram_eigenvalue": -1.1702141805315006e-10,
+        "output_normalization_error": 0.0
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.045454545073179954,
+        "scaled_primal_objective": 1.0000000167800824,
+        "scaled_dual_objective": 1.0000000168970191,
+        "absolute_primal_dual_gap": 1.169366825592988e-10,
+        "min_interpolation_slack": -8.328271405844134e-11,
+        "min_gram_eigenvalue": -1.1702141805315006e-10,
+        "output_normalization_error": 0.0
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.045454545073179954,
+        "scaled_primal_objective": 1.0000000167800824,
+        "scaled_dual_objective": 1.0000000168970191,
+        "absolute_primal_dual_gap": 1.169366825592988e-10,
+        "min_interpolation_slack": -8.328271405844134e-11,
+        "min_gram_eigenvalue": -1.1702141805315006e-10,
+        "output_normalization_error": 0.0
+      }
+    }
+  },
+  {
+    "h": "1.75",
+    "j": 6,
+    "N": 14,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.03921568601147331,
+        "scaled_primal_objective": 1.0000000134148612,
+        "scaled_dual_objective": 1.0000000134325853,
+        "absolute_primal_dual_gap": 1.772404445432585e-11,
+        "min_interpolation_slack": -5.4515947311983837e-11,
+        "min_gram_eigenvalue": -8.395427703752987e-11,
+        "output_normalization_error": 2.220446049250313e-16
+      },
+      "rule": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.039024384850180664,
+        "scaled_primal_objective": 1.0098282299331804,
+        "scaled_dual_objective": 1.009828229816388,
+        "absolute_primal_dual_gap": 1.1679235356609752e-10,
+        "min_interpolation_slack": -1.225582302311068e-09,
+        "min_gram_eigenvalue": -7.1981322153216e-10,
+        "output_normalization_error": 1.1102230246251565e-16
+      },
+      "terminal_pair": {
+        "status": "optimal_inaccurate",
+        "gradient_norm": 0.039024384850180664,
+        "scaled_primal_objective": 1.0098282299331804,
+        "scaled_dual_objective": 1.009828229816388,
+        "absolute_primal_dual_gap": 1.1679235356609752e-10,
+        "min_interpolation_slack": -1.225582302311068e-09,
+        "min_gram_eigenvalue": -7.1981322153216e-10,
+        "output_normalization_error": 1.1102230246251565e-16
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.0379146911504038,
+        "scaled_primal_objective": 1.0698049274725847,
+        "scaled_dual_objective": 1.0698049279259914,
+        "absolute_primal_dual_gap": 4.534066455619268e-10,
+        "min_interpolation_slack": -2.2593482640331786e-10,
+        "min_gram_eigenvalue": -8.057739487400369e-11,
+        "output_normalization_error": 2.220446049250313e-16
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.03846153671564772,
+        "scaled_primal_objective": 1.0396002481684825,
+        "scaled_dual_objective": 1.0396002481697713,
+        "absolute_primal_dual_gap": 1.2887468869848817e-12,
+        "min_interpolation_slack": -1.327747245483124e-09,
+        "min_gram_eigenvalue": -4.482917961315217e-09,
+        "output_normalization_error": 6.439293542825908e-14
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.03921568601147331,
+        "scaled_primal_objective": 1.0000000134148612,
+        "scaled_dual_objective": 1.0000000134325853,
+        "absolute_primal_dual_gap": 1.772404445432585e-11,
+        "min_interpolation_slack": -5.4515947311983837e-11,
+        "min_gram_eigenvalue": -8.395427703752987e-11,
+        "output_normalization_error": 2.220446049250313e-16
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.03911980423116643,
+        "scaled_primal_objective": 1.0049079768134221,
+        "scaled_dual_objective": 1.0049079768387505,
+        "absolute_primal_dual_gap": 2.5328406039193396e-11,
+        "min_interpolation_slack": -3.4287683803313485e-11,
+        "min_gram_eigenvalue": -3.933188327345071e-11,
+        "output_normalization_error": 1.1102230246251565e-16
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.04210526257735513,
+        "scaled_primal_objective": 0.8674548489878966,
+        "scaled_dual_objective": 0.8674548490679777,
+        "absolute_primal_dual_gap": 8.008105290002732e-11,
+        "min_interpolation_slack": -7.29777349661731e-12,
+        "min_gram_eigenvalue": 4.7690082071689e-11,
+        "output_normalization_error": 1.1102230246251565e-16
+      }
+    }
+  },
+  {
+    "h": "1.75",
+    "j": 6,
+    "N": 18,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.030769230075643417,
+        "scaled_primal_objective": 1.0000000450831796,
+        "scaled_dual_objective": 1.000000045089229,
+        "absolute_primal_dual_gap": 6.049383216577553e-12,
+        "min_interpolation_slack": -1.167497210019519e-10,
+        "min_gram_eigenvalue": -4.187785802693931e-11,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.0304182487149148,
+        "scaled_primal_objective": 1.0232102095777138,
+        "scaled_dual_objective": 1.0232102101656662,
+        "absolute_primal_dual_gap": 5.879523534702003e-10,
+        "min_interpolation_slack": -3.3050140402224315e-10,
+        "min_gram_eigenvalue": -1.1401980812020863e-10,
+        "output_normalization_error": 0.0
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.030651340230795833,
+        "scaled_primal_objective": 1.0077071509171869,
+        "scaled_dual_objective": 1.007707151195924,
+        "absolute_primal_dual_gap": 2.787370334544903e-10,
+        "min_interpolation_slack": -9.932277222901575e-11,
+        "min_gram_eigenvalue": 4.0389431339614335e-10,
+        "output_normalization_error": 0.0
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.029739774879263457,
+        "scaled_primal_objective": 1.0704291432680444,
+        "scaled_dual_objective": 1.0704291438016609,
+        "absolute_primal_dual_gap": 5.336164843328106e-10,
+        "min_interpolation_slack": -3.383771041143291e-10,
+        "min_gram_eigenvalue": -1.4582872094101708e-11,
+        "output_normalization_error": 0.0
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.030075187035631678,
+        "scaled_primal_objective": 1.0466864555636892,
+        "scaled_dual_objective": 1.0466864556632882,
+        "absolute_primal_dual_gap": 9.959899571754249e-11,
+        "min_interpolation_slack": -1.4969137041020986e-10,
+        "min_gram_eigenvalue": -3.717375249157445e-11,
+        "output_normalization_error": 0.0
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.030534349217272497,
+        "scaled_primal_objective": 1.015443915200978,
+        "scaled_dual_objective": 1.0154439158394402,
+        "absolute_primal_dual_gap": 6.384621720201267e-10,
+        "min_interpolation_slack": -2.7220314890996633e-10,
+        "min_gram_eigenvalue": 7.327880947665795e-10,
+        "output_normalization_error": 2.220446049250313e-16
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.030592734014449594,
+        "scaled_primal_objective": 1.0115717595272404,
+        "scaled_dual_objective": 1.0115717596058103,
+        "absolute_primal_dual_gap": 7.856981731890755e-11,
+        "min_interpolation_slack": -2.4524382524759858e-11,
+        "min_gram_eigenvalue": 6.41905127012467e-11,
+        "output_normalization_error": 9.547918011776346e-15
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.03199999638210425,
+        "scaled_primal_objective": 0.9245564220770369,
+        "scaled_dual_objective": 0.9245564224739015,
+        "absolute_primal_dual_gap": 3.9686454123000203e-10,
+        "min_interpolation_slack": 4.37339608971854e-11,
+        "min_gram_eigenvalue": 4.5794069855214187e-10,
+        "output_normalization_error": 1.1102230246251565e-16
+      }
+    }
+  },
+  {
+    "h": "1.9",
+    "j": 21,
+    "N": 2,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.8099999893366646,
+        "scaled_primal_objective": 0.0661526884934297,
+        "scaled_dual_objective": 0.06615268834245389,
+        "absolute_primal_dual_gap": 1.5097581518297432e-10,
+        "min_interpolation_slack": 1.205054833697261e-09,
+        "min_gram_eigenvalue": -7.651293454797294e-10,
+        "output_normalization_error": 0.0
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.8099999893366646,
+        "scaled_primal_objective": 0.0661526884934297,
+        "scaled_dual_objective": 0.06615268834245389,
+        "absolute_primal_dual_gap": 1.5097581518297432e-10,
+        "min_interpolation_slack": 1.205054833697261e-09,
+        "min_gram_eigenvalue": -7.651293454797294e-10,
+        "output_normalization_error": 0.0
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.8099999893366646,
+        "scaled_primal_objective": 0.0661526884934297,
+        "scaled_dual_objective": 0.06615268834245389,
+        "absolute_primal_dual_gap": 1.5097581518297432e-10,
+        "min_interpolation_slack": 1.205054833697261e-09,
+        "min_gram_eigenvalue": -7.651293454797294e-10,
+        "output_normalization_error": 0.0
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.8074999946069459,
+        "scaled_primal_objective": 0.06656293587788854,
+        "scaled_dual_objective": 0.06656293577100877,
+        "absolute_primal_dual_gap": 1.0687976892409523e-10,
+        "min_interpolation_slack": 2.8843361032926396e-10,
+        "min_gram_eigenvalue": -2.3760906640395043e-10,
+        "output_normalization_error": 0.0
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.8099999893366646,
+        "scaled_primal_objective": 0.0661526884934297,
+        "scaled_dual_objective": 0.06615268834245389,
+        "absolute_primal_dual_gap": 1.5097581518297432e-10,
+        "min_interpolation_slack": 1.205054833697261e-09,
+        "min_gram_eigenvalue": -7.651293454797294e-10,
+        "output_normalization_error": 0.0
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.8099999893366646,
+        "scaled_primal_objective": 0.0661526884934297,
+        "scaled_dual_objective": 0.06615268834245389,
+        "absolute_primal_dual_gap": 1.5097581518297432e-10,
+        "min_interpolation_slack": 1.205054833697261e-09,
+        "min_gram_eigenvalue": -7.651293454797294e-10,
+        "output_normalization_error": 0.0
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.8099999893366646,
+        "scaled_primal_objective": 0.0661526884934297,
+        "scaled_dual_objective": 0.06615268834245389,
+        "absolute_primal_dual_gap": 1.5097581518297432e-10,
+        "min_interpolation_slack": 1.205054833697261e-09,
+        "min_gram_eigenvalue": -7.651293454797294e-10,
+        "output_normalization_error": 0.0
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.8099999893366646,
+        "scaled_primal_objective": 0.0661526884934297,
+        "scaled_dual_objective": 0.06615268834245389,
+        "absolute_primal_dual_gap": 1.5097581518297432e-10,
+        "min_interpolation_slack": 1.205054833697261e-09,
+        "min_gram_eigenvalue": -7.651293454797294e-10,
+        "output_normalization_error": 0.0
+      }
+    }
+  },
+  {
+    "h": "1.9",
+    "j": 21,
+    "N": 42,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.012376237488995174,
+        "scaled_primal_objective": 1.0000000217783802,
+        "scaled_dual_objective": 1.0000000217970662,
+        "absolute_primal_dual_gap": 1.8685941682861085e-11,
+        "min_interpolation_slack": -8.458123090804293e-12,
+        "min_gram_eigenvalue": 1.7289036429657836e-11,
+        "output_normalization_error": 2.220446049250313e-16
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.012376237488995174,
+        "scaled_primal_objective": 1.0000000217783802,
+        "scaled_dual_objective": 1.0000000217970662,
+        "absolute_primal_dual_gap": 1.8685941682861085e-11,
+        "min_interpolation_slack": -8.458123090804293e-12,
+        "min_gram_eigenvalue": 1.7289036429657836e-11,
+        "output_normalization_error": 2.220446049250313e-16
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.012376237488995174,
+        "scaled_primal_objective": 1.0000000217783802,
+        "scaled_dual_objective": 1.0000000217970662,
+        "absolute_primal_dual_gap": 1.8685941682861085e-11,
+        "min_interpolation_slack": -8.458123090804293e-12,
+        "min_gram_eigenvalue": 1.7289036429657836e-11,
+        "output_normalization_error": 2.220446049250313e-16
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.012217469922018888,
+        "scaled_primal_objective": 1.026159148632595,
+        "scaled_dual_objective": 1.0261591486642363,
+        "absolute_primal_dual_gap": 3.164135620181696e-11,
+        "min_interpolation_slack": -9.057243843813012e-11,
+        "min_gram_eigenvalue": 1.020999043512611e-11,
+        "output_normalization_error": 2.6645352591003757e-15
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.012292562105983382,
+        "scaled_primal_objective": 1.0136603430337172,
+        "scaled_dual_objective": 1.0136603431220124,
+        "absolute_primal_dual_gap": 8.8295148970019e-11,
+        "min_interpolation_slack": -5.9908966676403e-11,
+        "min_gram_eigenvalue": 3.214652725935593e-11,
+        "output_normalization_error": 2.4424906541753444e-15
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.012376237488995174,
+        "scaled_primal_objective": 1.0000000217783802,
+        "scaled_dual_objective": 1.0000000217970662,
+        "absolute_primal_dual_gap": 1.8685941682861085e-11,
+        "min_interpolation_slack": -8.458123090804293e-12,
+        "min_gram_eigenvalue": 1.7289036429657836e-11,
+        "output_normalization_error": 2.220446049250313e-16
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.012376237488995174,
+        "scaled_primal_objective": 1.0000000217783802,
+        "scaled_dual_objective": 1.0000000217970662,
+        "absolute_primal_dual_gap": 1.8685941682861085e-11,
+        "min_interpolation_slack": -8.458123090804293e-12,
+        "min_gram_eigenvalue": 1.7289036429657836e-11,
+        "output_normalization_error": 2.220446049250313e-16
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.012376237488995174,
+        "scaled_primal_objective": 1.0000000217783802,
+        "scaled_dual_objective": 1.0000000217970662,
+        "absolute_primal_dual_gap": 1.8685941682861085e-11,
+        "min_interpolation_slack": -8.458123090804293e-12,
+        "min_gram_eigenvalue": 1.7289036429657836e-11,
+        "output_normalization_error": 2.220446049250313e-16
+      }
+    }
+  },
+  {
+    "h": "1.9",
+    "j": 21,
+    "N": 44,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.011820329983350525,
+        "scaled_primal_objective": 1.0000001668171121,
+        "scaled_dual_objective": 1.0000001668937022,
+        "absolute_primal_dual_gap": 7.659006762139597e-11,
+        "min_interpolation_slack": -6.750200398641937e-11,
+        "min_gram_eigenvalue": 1.1137942878566342e-10,
+        "output_normalization_error": 4.440892098500626e-16
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.011813348996049976,
+        "scaled_primal_objective": 1.0011823973839253,
+        "scaled_dual_objective": 1.0011823973982377,
+        "absolute_primal_dual_gap": 1.4312329099652743e-11,
+        "min_interpolation_slack": -5.0244253202436084e-12,
+        "min_gram_eigenvalue": 1.2322264842955009e-11,
+        "output_normalization_error": 8.881784197001252e-16
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.011813348996049976,
+        "scaled_primal_objective": 1.0011823973839253,
+        "scaled_dual_objective": 1.0011823973982377,
+        "absolute_primal_dual_gap": 1.4312329099652743e-11,
+        "min_interpolation_slack": -5.0244253202436084e-12,
+        "min_gram_eigenvalue": 1.2322264842955009e-11,
+        "output_normalization_error": 8.881784197001252e-16
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.011668610186093645,
+        "scaled_primal_objective": 1.0261740093111833,
+        "scaled_dual_objective": 1.0261740094370246,
+        "absolute_primal_dual_gap": 1.2584133735060732e-10,
+        "min_interpolation_slack": -8.788214600485844e-11,
+        "min_gram_eigenvalue": 2.1542704187476401e-10,
+        "output_normalization_error": 1.0658141036401503e-14
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.011737088752299731,
+        "scaled_primal_objective": 1.0142347741424649,
+        "scaled_dual_objective": 1.0142347741854214,
+        "absolute_primal_dual_gap": 4.295652722419163e-11,
+        "min_interpolation_slack": -3.1629143748546085e-11,
+        "min_gram_eigenvalue": 6.173258071499549e-11,
+        "output_normalization_error": 1.1102230246251565e-15
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.011820329983350525,
+        "scaled_primal_objective": 1.0000001668171121,
+        "scaled_dual_objective": 1.0000001668937022,
+        "absolute_primal_dual_gap": 7.659006762139597e-11,
+        "min_interpolation_slack": -6.750200398641937e-11,
+        "min_gram_eigenvalue": 1.1137942878566342e-10,
+        "output_normalization_error": 4.440892098500626e-16
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.011816837287867518,
+        "scaled_primal_objective": 1.0005913930729349,
+        "scaled_dual_objective": 1.0005913933964001,
+        "absolute_primal_dual_gap": 3.2346525458137876e-10,
+        "min_interpolation_slack": -9.424327984675074e-11,
+        "min_gram_eigenvalue": 3.490860110847961e-10,
+        "output_normalization_error": 1.7763568394002505e-15
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.012091891662743942,
+        "scaled_primal_objective": 0.9555882016120731,
+        "scaled_dual_objective": 0.9555882021204534,
+        "absolute_primal_dual_gap": 5.083802268046611e-10,
+        "min_interpolation_slack": 1.1106893182954991e-10,
+        "min_gram_eigenvalue": 1.7753023325621453e-09,
+        "output_normalization_error": 1.6431300764452317e-14
+      }
+    }
+  },
+  {
+    "h": "1.9",
+    "j": 21,
+    "N": 48,
+    "arms": {
+      "GD": {
+        "status": "optimal",
+        "gradient_norm": 0.010845986141322594,
+        "scaled_primal_objective": 1.000000155540132,
+        "scaled_dual_objective": 1.0000001556180536,
+        "absolute_primal_dual_gap": 7.792144707252646e-11,
+        "min_interpolation_slack": -4.381206508696778e-11,
+        "min_gram_eigenvalue": 4.650844080767605e-11,
+        "output_normalization_error": 4.440892098500626e-15
+      },
+      "rule": {
+        "status": "optimal",
+        "gradient_norm": 0.010828370183775058,
+        "scaled_primal_objective": 1.0032564700375586,
+        "scaled_dual_objective": 1.0032564700634234,
+        "absolute_primal_dual_gap": 2.5864865804692272e-11,
+        "min_interpolation_slack": -7.154721259894359e-12,
+        "min_gram_eigenvalue": 1.9062351731315886e-11,
+        "output_normalization_error": 2.6645352591003757e-15
+      },
+      "terminal_pair": {
+        "status": "optimal",
+        "gradient_norm": 0.010840108147074465,
+        "scaled_primal_objective": 1.0010849397026724,
+        "scaled_dual_objective": 1.0010849397219852,
+        "absolute_primal_dual_gap": 1.9312773602564448e-11,
+        "min_interpolation_slack": -1.602362686980996e-11,
+        "min_gram_eigenvalue": 3.204194945615752e-11,
+        "output_normalization_error": 1.5543122344752192e-15
+      },
+      "immediate": {
+        "status": "optimal",
+        "gradient_norm": 0.010706637052687889,
+        "scaled_primal_objective": 1.0261999675481526,
+        "scaled_dual_objective": 1.0261999676134383,
+        "absolute_primal_dual_gap": 6.528577678466263e-11,
+        "min_interpolation_slack": -7.262124235296596e-11,
+        "min_gram_eigenvalue": 1.1571236402087296e-10,
+        "output_normalization_error": 5.551115123125783e-16
+      },
+      "half_prefix": {
+        "status": "optimal",
+        "gradient_norm": 0.010764258324492128,
+        "scaled_primal_objective": 1.0152428386951569,
+        "scaled_dual_objective": 1.0152428390906199,
+        "absolute_primal_dual_gap": 3.9546299568371523e-10,
+        "min_interpolation_slack": -2.6549429321676143e-10,
+        "min_gram_eigenvalue": 4.445574233895139e-10,
+        "output_normalization_error": 2.930988785010413e-14
+      },
+      "one_pair_later": {
+        "status": "optimal",
+        "gradient_norm": 0.010834235200877805,
+        "scaled_primal_objective": 1.0021705560641119,
+        "scaled_dual_objective": 1.0021705561230507,
+        "absolute_primal_dual_gap": 5.893885379748554e-11,
+        "min_interpolation_slack": -6.483347192443034e-11,
+        "min_gram_eigenvalue": 1.814820009179767e-11,
+        "output_normalization_error": 8.881784197001252e-15
+      },
+      "half_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.01083717121676431,
+        "scaled_primal_objective": 1.001627611777731,
+        "scaled_dual_objective": 1.0016276117894019,
+        "absolute_primal_dual_gap": 1.167088647946457e-11,
+        "min_interpolation_slack": -1.8844259486172632e-11,
+        "min_gram_eigenvalue": -6.3675105560187646e-12,
+        "output_normalization_error": 3.3306690738754696e-15
+      },
+      "double_increment": {
+        "status": "optimal",
+        "gradient_norm": 0.011049722473937963,
+        "scaled_primal_objective": 0.963463834387836,
+        "scaled_dual_objective": 0.9634638344582985,
+        "absolute_primal_dual_gap": 7.046252470388481e-11,
+        "min_interpolation_slack": 7.66009478070373e-12,
+        "min_gram_eigenvalue": 5.362030530551514e-10,
+        "output_normalization_error": 4.218847493575595e-15
+      }
+    }
+  }
+]

@@ -1,0 +1,150 @@
+{
+  "normalized_step": 1,
+  "coefficient": 1.2,
+  "rows": [
+    {
+      "N": 2,
+      "schedules": {
+        "terminal": [
+          1.2
+        ],
+        "feedback": [
+          1.2
+        ]
+      },
+      "results": {
+        "terminal": {
+          "status": "optimal",
+          "gradient_norm": 0.2941176467675717,
+          "scaled_primal_objective": 1.2844444469883027,
+          "scaled_dual_objective": 1.2844444471415453,
+          "absolute_primal_dual_gap": 1.5324252977677588e-10,
+          "min_interpolation_slack": -5.191678198457339e-10,
+          "min_gram_eigenvalue": -1.2639042542750291e-09,
+          "output_normalization_error": 4.440892098500626e-16
+        },
+        "feedback": {
+          "status": "optimal",
+          "gradient_norm": 0.2941176467675717,
+          "scaled_primal_objective": 1.2844444469883027,
+          "scaled_dual_objective": 1.2844444471415453,
+          "absolute_primal_dual_gap": 1.5324252977677588e-10,
+          "min_interpolation_slack": -5.191678198457339e-10,
+          "min_gram_eigenvalue": -1.2639042542750291e-09,
+          "output_normalization_error": 4.440892098500626e-16
+        }
+      }
+    },
+    {
+      "N": 4,
+      "schedules": {
+        "terminal": [
+          1.0,
+          1.2
+        ],
+        "feedback": [
+          1.2,
+          1.2
+        ]
+      },
+      "results": {
+        "terminal": {
+          "status": "optimal",
+          "gradient_norm": 0.1851851850189466,
+          "scaled_primal_objective": 1.1664000020941272,
+          "scaled_dual_objective": 1.1664000020983178,
+          "absolute_primal_dual_gap": 4.190647828750116e-12,
+          "min_interpolation_slack": -3.8708902749817753e-10,
+          "min_gram_eigenvalue": -2.932536221394775e-10,
+          "output_normalization_error": 8.881784197001252e-16
+        },
+        "feedback": {
+          "status": "optimal",
+          "gradient_norm": 0.17241379313103977,
+          "scaled_primal_objective": 1.3455999995693253,
+          "scaled_dual_objective": 1.3455999995855628,
+          "absolute_primal_dual_gap": 1.6237455824352764e-11,
+          "min_interpolation_slack": -3.543221271939956e-10,
+          "min_gram_eigenvalue": -1.780664695512395e-09,
+          "output_normalization_error": 7.169154159214486e-12
+        }
+      }
+    },
+    {
+      "N": 6,
+      "schedules": {
+        "terminal": [
+          1.0,
+          1.0,
+          1.2
+        ],
+        "feedback": [
+          1.2,
+          1.2,
+          1.2
+        ]
+      },
+      "results": {
+        "terminal": {
+          "status": "optimal",
+          "gradient_norm": 0.1351351350189619,
+          "scaled_primal_objective": 1.1175510223296399,
+          "scaled_dual_objective": 1.1175510223357004,
+          "absolute_primal_dual_gap": 6.0604854468238045e-12,
+          "min_interpolation_slack": -1.0681455719918631e-10,
+          "min_gram_eigenvalue": -6.838270038876343e-11,
+          "output_normalization_error": 0.0
+        },
+        "feedback": {
+          "status": "optimal",
+          "gradient_norm": 0.12195121902893448,
+          "scaled_primal_objective": 1.3722449088348758,
+          "scaled_dual_objective": 1.372244908861259,
+          "absolute_primal_dual_gap": 2.6383117912587295e-11,
+          "min_interpolation_slack": -4.947684484335468e-10,
+          "min_gram_eigenvalue": -4.2983218091360614e-10,
+          "output_normalization_error": 4.884981308350689e-15
+        }
+      }
+    },
+    {
+      "N": 8,
+      "schedules": {
+        "terminal": [
+          1.0,
+          1.0,
+          1.0,
+          1.2
+        ],
+        "feedback": [
+          1.2,
+          1.2,
+          1.2,
+          1.2
+        ]
+      },
+      "results": {
+        "terminal": {
+          "status": "optimal",
+          "gradient_norm": 0.10638297836442431,
+          "scaled_primal_objective": 1.0908642048929136,
+          "scaled_dual_objective": 1.090864205203888,
+          "absolute_primal_dual_gap": 3.1097435737592605e-10,
+          "min_interpolation_slack": -1.7924981499106707e-09,
+          "min_gram_eigenvalue": -2.662881743949491e-09,
+          "output_normalization_error": 1.1264322807846838e-12
+        },
+        "feedback": {
+          "status": "optimal_inaccurate",
+          "gradient_norm": 0.0943396207926309,
+          "scaled_primal_objective": 1.3871605481986164,
+          "scaled_dual_objective": 1.3871605484550964,
+          "absolute_primal_dual_gap": 2.5647994839061994e-10,
+          "min_interpolation_slack": -1.403371863162306e-09,
+          "min_gram_eigenvalue": -1.371590231975554e-09,
+          "output_normalization_error": 0.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+task,seed,W_first,W1594_saved
+breast_cancer_logistic,0,1592,2
+breast_cancer_logistic,1,1592,2
+breast_cancer_logistic,2,1592,2
+breast_cancer_logistic,3,1592,2
+breast_cancer_logistic,4,1592,2
+diabetes_ridge,0,1584,2
+diabetes_ridge,1,1584,2
+diabetes_ridge,2,1584,2
+diabetes_ridge,3,1584,2
+diabetes_ridge,4,1584,2
+digits_softmax,0,1592,2
+digits_softmax,1,1592,2
+digits_softmax,2,1592,2
+digits_softmax,3,1592,2
+digits_softmax,4,1592,2
